@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Love ❤️</title>
+
+<style>
+body{
+background: linear-gradient(to right, #000000, #1c1c1c);
+color:white;
+text-align:center;
+font-family:Arial;
+}
+h1{margin-top:40px;}
+h2{color:pink;}
+img{
+width:220px;
+height:220px;
+border-radius:50%;
+border:5px solid pink;
+object-fit:cover;
+margin-top:20px;
+}
+button{
+background:pink;
+border:none;
+padding:12px 25px;
+border-radius:20px;
+font-size:16px;
+margin-top:20px;
+cursor:pointer;
+}
+button:hover{
+background:#ff4d88;
+}
+#msg{display:none;margin-top:20px;font-size:20px;}
+</style>
+</head>
+
+<body>
+
+<h1>For My Forever Person ❤️</h1>
+<h2>DIVYANSH</h2>
+
+<img src="love.jpg">
+
+<p>
+From the moment you came into my life, everything became beautiful.
+You are my today and all of my tomorrows 💕
+</p>
+
+<button onclick="showMsg()">Click If You Love Me 😘</button>
+
+<p id="msg">
+I Choose You. Today. Tomorrow. Always. ❤️
+</p>
+
+<script>
+function showMsg(){
+document.getElementById("msg").style.display="block";
+}
+</script>
+
+</body>
+</html>
